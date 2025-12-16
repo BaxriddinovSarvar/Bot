@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarvarbek | Junior Web Developer</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#38bdf8'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+
+<body class="bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-900 dark:to-slate-800 text-slate-800 dark:text-slate-200 transition-all duration-300">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed top-0 w-full z-50 bg-primary text-white">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center shadow rounded-b-2xl">
+    <h1 class="text-2xl font-bold">Sarvarbek</h1>
+
+    <nav class="hidden md:flex gap-8 font-medium">
+      <a href="#home" id="navHome">Главная</a>
+      <a href="#skills" id="navSkills">Навыки</a>
+      <a href="#projects" id="navProjects">Проекты</a>
+      <a href="#contact" id="navContact">Контакты</a>
+    </nav>
+
+    <div class="flex gap-2 items-center">
+      <button id="langRu" class="border px-3 py-1 rounded-full">RU</button>
+      <button id="langUz" class="border px-3 py-1 rounded-full">UZ</button>
+      <button id="langEn" class="border px-3 py-1 rounded-full">EN</button>
+      <button id="themeToggle" class="border px-3 py-1 rounded-full">🌙</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="min-h-screen flex items-center justify-center text-center px-6">
+  <div class="mt-28" data-aos="fade-up">
+    <img src="https://cdn.prod.website-files.com/60bf472d552095558f2bb639/6571bef3004f731c4cf6a0f8_AdobeStock_621257611.webp"
+         class="mx-auto mb-6 w-40 h-40 rounded-full border-4 border-primary">
+
+    <h2 class="text-5xl font-extrabold mb-4" id="heroTitle">Junior Web Developer</h2>
+
+    <p class="text-primary mb-4">
+      <a href="mailto:baxriddinovsarvar91@gmail.com">baxriddinovsarvar91@gmail.com</a>
+    </p>
+
+    <p class="max-w-2xl mx-auto opacity-80" id="heroAbout">
+      Создаю современные, стильные и адаптивные веб-сайты.
+    </p>
+
+    <div class="mt-8 flex justify-center gap-6">
+      <a href="#projects" id="btnProjects"
+         class="px-6 py-3 bg-primary text-white rounded-2xl">Проекты</a>
+      <a href="cv.pdf" id="btnCV"
+         class="px-6 py-3 bg-primary text-white rounded-2xl">Скачать CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="max-w-7xl mx-auto px-6 py-24">
+  <h3 class="text-4xl font-bold text-center mb-12" id="skillsTitle">Навыки</h3>
+
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">HTML & CSS</div>
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">Tailwind / SCSS</div>
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">JavaScript</div>
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">Git & GitHub</div>
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">Figma</div>
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">Responsive Design</div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="py-24 bg-black/5 dark:bg-white/5">
+  <h3 class="text-4xl font-bold text-center mb-12" id="projectsTitle">Проекты</h3>
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">
+      <h4 class="font-bold">Portfolio</h4>
+      <p class="opacity-70">Личный сайт</p>
+    </div>
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">
+      <h4 class="font-bold">Landing Page</h4>
+      <p class="opacity-70">Продающий сайт</p>
+    </div>
+    <div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow">
+      <h4 class="font-bold">Учебные проекты</h4>
+      <p class="opacity-70">Практика</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="max-w-7xl mx-auto px-6 py-24 text-center">
+  <h3 class="text-4xl font-bold mb-8" id="contactTitle">Контакты</h3>
+
+  <p>📧 <a href="mailto:baxriddinovsarvar91@gmail.com">baxriddinovsarvar91@gmail.com</a></p>
+  <p>📞 <a href="tel:+998938233105">+998938233105</a></p>
+  <p>💬 <a href="https://t.me/Sarvarc1k3105" target="_blank">Telegram</a></p>
+  <p>🔗 <a href="https://github.com/BaxriddinovSarvar" target="_blank">GitHub</a></p>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-primary text-white text-center py-6">
+  <p id="footerText">© 2025 Sarvarbek Baxriddinov. Все права защищены.</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({ once: true });
+
+const texts = {
+  ru: {
+    home: 'Главная',
+    skills: 'Навыки',
+    projects: 'Проекты',
+    contact: 'Контакты',
+    title: 'Junior Web Developer',
+    about: 'Создаю современные, стильные и адаптивные веб-сайты.',
+    btnProjects: 'Проекты',
+    btnCV: 'Скачать CV',
+    footer: '© 2025 Sarvarbek Baxriddinov. Все права защищены.'
+  },
+  uz: {
+    home: 'Bosh sahifa',
+    skills: 'Ko‘nikmalar',
+    projects: 'Loyihalar',
+    contact: 'Aloqa',
+    title: 'Junior Web Dasturchi',
+    about: 'Zamonaviy va moslashuvchan veb-saytlar yarataman.',
+    btnProjects: 'Loyihalar',
+    btnCV: 'CV yuklab olish',
+    footer: '© 2025 Sarvarbek Baxriddinov. Barcha huquqlar himoyalangan.'
+  },
+  en: {
+    home: 'Home',
+    skills: 'Skills',
+    projects: 'Projects',
+    contact: 'Contacts',
+    title: 'Junior Web Developer',
+    about: 'I build modern and responsive websites.',
+    btnProjects: 'Projects',
+    btnCV: 'Download CV',
+    footer: '© 2025 Sarvarbek Baxriddinov. All rights reserved.'
+  }
+};
+
+function setLanguage(lang) {
+  navHome.textContent = texts[lang].home;
+  navSkills.textContent = texts[lang].skills;
+  navProjects.textContent = texts[lang].projects;
+  navContact.textContent = texts[lang].contact;
+  heroTitle.textContent = texts[lang].title;
+  heroAbout.textContent = texts[lang].about;
+  btnProjects.textContent = texts[lang].btnProjects;
+  btnCV.textContent = texts[lang].btnCV;
+  skillsTitle.textContent = texts[lang].skills;
+  projectsTitle.textContent = texts[lang].projects;
+  contactTitle.textContent = texts[lang].contact;
+  footerText.textContent = texts[lang].footer;
+}
+
+langRu.onclick = () => setLanguage('ru');
+langUz.onclick = () => setLanguage('uz');
+langEn.onclick = () => setLanguage('en');
+
+themeToggle.onclick = () => {
+  document.documentElement.classList.toggle('dark');
+  themeToggle.textContent =
+    document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+};
+
+setLanguage('ru');
+</script>
+
+</body>
+</html>
